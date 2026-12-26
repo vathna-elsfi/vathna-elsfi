@@ -15,7 +15,7 @@
 My name is Sereivathna, a Software Engineering student at Cambodia University of Technology and Science. I love building small project and exploring the world of AI.
 
 Beyond coding, I bring unique problem-solving and leadership experiences to my work:
-* 🗓️ Organized & coordinated events with the Planning Team at Event Nexus Club
+* 🗓️ <b> Organized & coordinated events </b> with the Planning Team at Event Nexus Club
 * 🎮 Collaborated on game projects as part of KIT Game Dev
 * 🎬 Produced digital media for the Content Creation Team at KIT
 * 📊 Managed budgets and finances as Student Council Treasurer
