@@ -16,10 +16,10 @@ My name is Sereivathna, a Software Engineering student at Cambodia University of
 
 Beyond coding, I bring unique problem-solving and leadership experiences to my work:
 * 🗓️ <b> Organized & coordinated events </b> with the Planning Team at Event Nexus Club
-* 🎮 Collaborated on game projects as part of KIT Game Dev
-* 🎬 Produced digital media for the Content Creation Team at KIT
-* 📊 Managed budgets and finances as Student Council Treasurer
-* 🤝 Dedicated 5 years to community service as a Red Cross Cambodia volunteer
+* 🎮 <b> Collaborated on game projects </b> as part of KIT Game Dev
+* 🎬 <b> Produced digital media </b> for the Content Creation Team at KIT
+* 📊 <b> Managed budgets and finances </b> as Student Council Treasurer
+* 🤝 <b> Dedicated 5 years to community service </b> as a Red Cross Cambodia volunteer
 
   
 
